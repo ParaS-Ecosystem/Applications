@@ -1,0 +1,4 @@
+[submodule "GROMACS"]
+	path = GROMACS
+	url = https://github.com/ParaS-Ecosystem/gromacs.git
+	branch = paras-support
