@@ -1,4 +1,4 @@
 [submodule "GROMACS"]
 	path = GROMACS
-	url = https://github.com/ParaS-Ecosystem/gromacs.git
-	branch = paras-support
+	url = https://github.com/CDAC-SSDG/gromacs.git
+	branch = CDAC-SSDG-ParaS-compiler-support
